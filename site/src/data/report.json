@@ -1,0 +1,3161 @@
+{
+ "meta": {
+  "title": "Saudi residential property prices, 2022–2024",
+  "synthetic": true,
+  "first_listing": "2022-01-01",
+  "last_listing": "2024-12-31",
+  "cities": [
+   "Abha",
+   "Buraidah",
+   "Dammam",
+   "Jeddah",
+   "Khobar",
+   "Madinah",
+   "Makkah",
+   "Riyadh",
+   "Tabuk"
+  ],
+  "property_types": [
+   "Apartment",
+   "Floor",
+   "Townhouse",
+   "Villa",
+   "Land"
+  ],
+  "home_types": [
+   "Apartment",
+   "Floor",
+   "Townhouse",
+   "Villa"
+  ],
+  "highlight_cities": [
+   "Riyadh",
+   "Jeddah",
+   "Dammam"
+  ]
+ },
+ "cleaning": {
+  "raw_rows": 5045,
+  "duplicates_removed": 45,
+  "city_spellings": 23,
+  "cities": 9,
+  "districts_unknown": 50,
+  "bathrooms_imputed": 127,
+  "age_imputed": 169,
+  "outliers_removed": 19,
+  "clean_rows": 4981,
+  "homes": 4207,
+  "land": 774,
+  "spellings": {
+   "Khobar": [
+    "Al Khobar",
+    "Al-Khobar"
+   ],
+   "Madinah": [
+    "Al Madinah",
+    "Medina"
+   ],
+   "Riyadh": [
+    "Ar Riyadh",
+    "RIYADH",
+    "Riyadh ",
+    "riyadh"
+   ],
+   "Jeddah": [
+    "Jeddah ",
+    "Jiddah",
+    "jeddah"
+   ],
+   "Makkah": [
+    "Makkah Al Mukarramah",
+    "Mecca"
+   ],
+   "Dammam": [
+    "dammam"
+   ]
+  },
+  "outlier_examples": [
+   {
+    "city": "Jeddah",
+    "type": "Townhouse",
+    "area_sqm": 8,
+    "price_sar": 1955000,
+    "price_per_sqm": 244375
+   },
+   {
+    "city": "Riyadh",
+    "type": "Villa",
+    "area_sqm": 24,
+    "price_sar": 1880000,
+    "price_per_sqm": 78333
+   },
+   {
+    "city": "Makkah",
+    "type": "Villa",
+    "area_sqm": 304,
+    "price_sar": 23000000,
+    "price_per_sqm": 75658
+   },
+   {
+    "city": "Riyadh",
+    "type": "Floor",
+    "area_sqm": 230,
+    "price_sar": 5600000,
+    "price_per_sqm": 24348
+   },
+   {
+    "city": "Buraidah",
+    "type": "Apartment",
+    "area_sqm": 231,
+    "price_sar": 5350000,
+    "price_per_sqm": 23160
+   },
+   {
+    "city": "Khobar",
+    "type": "Land",
+    "area_sqm": 962,
+    "price_sar": 19050000,
+    "price_per_sqm": 19802
+   }
+  ]
+ },
+ "insights": [
+  "Riyadh is the most expensive market, at a median of SAR 4,819/m² for homes: 2.2× the cheapest city, Buraidah.",
+  "Riyadh is pulling away: prices there rose +16% between 2022 and 2024, against a median of +5% for the other cities.",
+  "District matters as much as city: inside Riyadh, Hittin is 2.3× pricier per m² than Al Shifa.",
+  "SAR 1M buys about 174 m² of apartment in Riyadh but 423 m² in Buraidah.",
+  "New builds list about 11% above 6–10-year-old homes, and furnished apartments 8% higher per m².",
+  "Buyers pay for floor area, not room count: with size held constant an extra bedroom adds +0.6%, and 10% more area costs about 9% more.",
+  "A simple hedonic model explains 83% of the variation in log price on held-out listings, with a median error of 15%."
+ ],
+ "headline": {
+  "riyadh_median": 4819,
+  "cheapest_city": "Buraidah",
+  "cheapest_median": 2232,
+  "riyadh_growth": 0.1614,
+  "others_growth_median": 0.0506
+ },
+ "distribution": {
+  "homes": [
+   {
+    "city": "Buraidah",
+    "median": 2232,
+    "q1": 2032,
+    "q3": 2460,
+    "n": 206
+   },
+   {
+    "city": "Tabuk",
+    "median": 2386,
+    "q1": 2127,
+    "q3": 2700,
+    "n": 183
+   },
+   {
+    "city": "Abha",
+    "median": 2757,
+    "q1": 2442,
+    "q3": 3092,
+    "n": 175
+   },
+   {
+    "city": "Dammam",
+    "median": 3092,
+    "q1": 2762,
+    "q3": 3576,
+    "n": 389
+   },
+   {
+    "city": "Madinah",
+    "median": 3747,
+    "q1": 3353,
+    "q3": 4173,
+    "n": 330
+   },
+   {
+    "city": "Khobar",
+    "median": 3902,
+    "q1": 3389,
+    "q3": 4601,
+    "n": 292
+   },
+   {
+    "city": "Jeddah",
+    "median": 4274,
+    "q1": 3643,
+    "q3": 5092,
+    "n": 858
+   },
+   {
+    "city": "Makkah",
+    "median": 4754,
+    "q1": 4062,
+    "q3": 5457,
+    "n": 381
+   },
+   {
+    "city": "Riyadh",
+    "median": 4819,
+    "q1": 3851,
+    "q3": 6086,
+    "n": 1393
+   }
+  ],
+  "Apartment": [
+   {
+    "city": "Buraidah",
+    "median": 2320,
+    "q1": 2111,
+    "q3": 2585,
+    "n": 85
+   },
+   {
+    "city": "Tabuk",
+    "median": 2576,
+    "q1": 2342,
+    "q3": 2836,
+    "n": 77
+   },
+   {
+    "city": "Abha",
+    "median": 2874,
+    "q1": 2695,
+    "q3": 3373,
+    "n": 81
+   },
+   {
+    "city": "Dammam",
+    "median": 3252,
+    "q1": 2929,
+    "q3": 3712,
+    "n": 164
+   },
+   {
+    "city": "Madinah",
+    "median": 3881,
+    "q1": 3459,
+    "q3": 4503,
+    "n": 140
+   },
+   {
+    "city": "Khobar",
+    "median": 4457,
+    "q1": 3812,
+    "q3": 4845,
+    "n": 113
+   },
+   {
+    "city": "Jeddah",
+    "median": 4593,
+    "q1": 3946,
+    "q3": 5374,
+    "n": 374
+   },
+   {
+    "city": "Makkah",
+    "median": 5099,
+    "q1": 4329,
+    "q3": 5851,
+    "n": 157
+   },
+   {
+    "city": "Riyadh",
+    "median": 5245,
+    "q1": 4045,
+    "q3": 6510,
+    "n": 560
+   }
+  ],
+  "Floor": [
+   {
+    "city": "Buraidah",
+    "median": 2165,
+    "q1": 2006,
+    "q3": 2390,
+    "n": 34
+   },
+   {
+    "city": "Tabuk",
+    "median": 2185,
+    "q1": 2021,
+    "q3": 2500,
+    "n": 37
+   },
+   {
+    "city": "Abha",
+    "median": 2377,
+    "q1": 2222,
+    "q3": 2736,
+    "n": 28
+   },
+   {
+    "city": "Dammam",
+    "median": 2922,
+    "q1": 2554,
+    "q3": 3197,
+    "n": 56
+   },
+   {
+    "city": "Khobar",
+    "median": 3512,
+    "q1": 3164,
+    "q3": 3938,
+    "n": 58
+   },
+   {
+    "city": "Madinah",
+    "median": 3531,
+    "q1": 3108,
+    "q3": 3889,
+    "n": 53
+   },
+   {
+    "city": "Jeddah",
+    "median": 4076,
+    "q1": 3376,
+    "q3": 4673,
+    "n": 163
+   },
+   {
+    "city": "Makkah",
+    "median": 4378,
+    "q1": 3828,
+    "q3": 4942,
+    "n": 58
+   },
+   {
+    "city": "Riyadh",
+    "median": 4435,
+    "q1": 3469,
+    "q3": 5463,
+    "n": 245
+   }
+  ],
+  "Townhouse": [
+   {
+    "city": "Buraidah",
+    "median": 2281,
+    "q1": 2100,
+    "q3": 2428,
+    "n": 35
+   },
+   {
+    "city": "Tabuk",
+    "median": 2327,
+    "q1": 2127,
+    "q3": 2565,
+    "n": 19
+   },
+   {
+    "city": "Abha",
+    "median": 2649,
+    "q1": 2418,
+    "q3": 2880,
+    "n": 22
+   },
+   {
+    "city": "Dammam",
+    "median": 3040,
+    "q1": 2679,
+    "q3": 3599,
+    "n": 47
+   },
+   {
+    "city": "Khobar",
+    "median": 3754,
+    "q1": 3363,
+    "q3": 4556,
+    "n": 33
+   },
+   {
+    "city": "Madinah",
+    "median": 3755,
+    "q1": 3324,
+    "q3": 4079,
+    "n": 47
+   },
+   {
+    "city": "Jeddah",
+    "median": 4268,
+    "q1": 3699,
+    "q3": 4994,
+    "n": 99
+   },
+   {
+    "city": "Makkah",
+    "median": 4538,
+    "q1": 4183,
+    "q3": 5338,
+    "n": 58
+   },
+   {
+    "city": "Riyadh",
+    "median": 4984,
+    "q1": 3783,
+    "q3": 6070,
+    "n": 165
+   }
+  ],
+  "Villa": [
+   {
+    "city": "Buraidah",
+    "median": 2124,
+    "q1": 1910,
+    "q3": 2310,
+    "n": 52
+   },
+   {
+    "city": "Tabuk",
+    "median": 2329,
+    "q1": 2006,
+    "q3": 2688,
+    "n": 50
+   },
+   {
+    "city": "Abha",
+    "median": 2591,
+    "q1": 2386,
+    "q3": 2896,
+    "n": 44
+   },
+   {
+    "city": "Dammam",
+    "median": 3007,
+    "q1": 2705,
+    "q3": 3453,
+    "n": 122
+   },
+   {
+    "city": "Madinah",
+    "median": 3703,
+    "q1": 3312,
+    "q3": 4037,
+    "n": 90
+   },
+   {
+    "city": "Khobar",
+    "median": 3802,
+    "q1": 3400,
+    "q3": 4246,
+    "n": 88
+   },
+   {
+    "city": "Jeddah",
+    "median": 4044,
+    "q1": 3431,
+    "q3": 4771,
+    "n": 222
+   },
+   {
+    "city": "Riyadh",
+    "median": 4517,
+    "q1": 3720,
+    "q3": 5990,
+    "n": 423
+   },
+   {
+    "city": "Makkah",
+    "median": 4582,
+    "q1": 3791,
+    "q3": 5310,
+    "n": 108
+   }
+  ],
+  "Land": [
+   {
+    "city": "Buraidah",
+    "median": 1151,
+    "q1": 1033,
+    "q3": 1282,
+    "n": 27
+   },
+   {
+    "city": "Tabuk",
+    "median": 1237,
+    "q1": 1101,
+    "q3": 1359,
+    "n": 32
+   },
+   {
+    "city": "Abha",
+    "median": 1390,
+    "q1": 1252,
+    "q3": 1514,
+    "n": 29
+   },
+   {
+    "city": "Dammam",
+    "median": 1730,
+    "q1": 1541,
+    "q3": 1907,
+    "n": 60
+   },
+   {
+    "city": "Madinah",
+    "median": 2246,
+    "q1": 2064,
+    "q3": 2522,
+    "n": 61
+   },
+   {
+    "city": "Khobar",
+    "median": 2383,
+    "q1": 2108,
+    "q3": 2621,
+    "n": 56
+   },
+   {
+    "city": "Jeddah",
+    "median": 2744,
+    "q1": 2266,
+    "q3": 3232,
+    "n": 177
+   },
+   {
+    "city": "Makkah",
+    "median": 2919,
+    "q1": 2660,
+    "q3": 3323,
+    "n": 60
+   },
+   {
+    "city": "Riyadh",
+    "median": 3700,
+    "q1": 2966,
+    "q3": 4618,
+    "n": 272
+   }
+  ]
+ },
+ "districts": {
+  "homes": {
+   "Abha": [
+    {
+     "district": "Al Mahalah",
+     "median": 2713,
+     "n": 49
+    },
+    {
+     "district": "Al Wardatain",
+     "median": 2723,
+     "n": 64
+    },
+    {
+     "district": "Al Mansak",
+     "median": 2868,
+     "n": 59
+    }
+   ],
+   "Buraidah": [
+    {
+     "district": "Al Iskan",
+     "median": 2143,
+     "n": 67
+    },
+    {
+     "district": "Al Rayyan",
+     "median": 2298,
+     "n": 80
+    },
+    {
+     "district": "Al Safra",
+     "median": 2331,
+     "n": 55
+    }
+   ],
+   "Dammam": [
+    {
+     "district": "Al Shulah",
+     "median": 2862,
+     "n": 55
+    },
+    {
+     "district": "Al Muntazah",
+     "median": 2868,
+     "n": 74
+    },
+    {
+     "district": "Al Mazruiyah",
+     "median": 2969,
+     "n": 67
+    },
+    {
+     "district": "Al Nur",
+     "median": 3085,
+     "n": 72
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 3439,
+     "n": 58
+    },
+    {
+     "district": "Al Shati",
+     "median": 3934,
+     "n": 59
+    }
+   ],
+   "Jeddah": [
+    {
+     "district": "Al Hamdaniyah",
+     "median": 2966,
+     "n": 83
+    },
+    {
+     "district": "Al Samer",
+     "median": 3578,
+     "n": 78
+    },
+    {
+     "district": "Al Safa",
+     "median": 3729,
+     "n": 69
+    },
+    {
+     "district": "Al Rehab",
+     "median": 3908,
+     "n": 79
+    },
+    {
+     "district": "Al Marwah",
+     "median": 4122,
+     "n": 65
+    },
+    {
+     "district": "Al Naeem",
+     "median": 4160,
+     "n": 80
+    },
+    {
+     "district": "Al Salamah",
+     "median": 4597,
+     "n": 81
+    },
+    {
+     "district": "Al Zahra",
+     "median": 4752,
+     "n": 76
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4888,
+     "n": 65
+    },
+    {
+     "district": "Obhur Al Shamaliyah",
+     "median": 5249,
+     "n": 92
+    },
+    {
+     "district": "Al Shati",
+     "median": 5990,
+     "n": 86
+    }
+   ],
+   "Khobar": [
+    {
+     "district": "Al Aqrabiyah",
+     "median": 3412,
+     "n": 57
+    },
+    {
+     "district": "Al Rakah",
+     "median": 3535,
+     "n": 70
+    },
+    {
+     "district": "Al Hizam Al Akhdar",
+     "median": 3942,
+     "n": 64
+    },
+    {
+     "district": "Al Ulaya",
+     "median": 4286,
+     "n": 41
+    },
+    {
+     "district": "Al Khuzama",
+     "median": 4733,
+     "n": 56
+    }
+   ],
+   "Madinah": [
+    {
+     "district": "Shuran",
+     "median": 3231,
+     "n": 75
+    },
+    {
+     "district": "Al Khalidiyah",
+     "median": 3585,
+     "n": 68
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3861,
+     "n": 57
+    },
+    {
+     "district": "Al Rabwah",
+     "median": 3911,
+     "n": 53
+    },
+    {
+     "district": "Qurban",
+     "median": 4178,
+     "n": 72
+    }
+   ],
+   "Makkah": [
+    {
+     "district": "Batha Quraish",
+     "median": 3852,
+     "n": 78
+    },
+    {
+     "district": "Al Naseem",
+     "median": 4074,
+     "n": 71
+    },
+    {
+     "district": "Al Shawqiyah",
+     "median": 4777,
+     "n": 86
+    },
+    {
+     "district": "Al Awali",
+     "median": 5233,
+     "n": 80
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 5880,
+     "n": 65
+    }
+   ],
+   "Riyadh": [
+    {
+     "district": "Al Shifa",
+     "median": 2995,
+     "n": 83,
+     "north": false
+    },
+    {
+     "district": "Badr",
+     "median": 3316,
+     "n": 62,
+     "north": false
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3418,
+     "n": 78,
+     "north": false
+    },
+    {
+     "district": "Al Suwaidi",
+     "median": 3591,
+     "n": 85,
+     "north": false
+    },
+    {
+     "district": "Al Rimal",
+     "median": 3976,
+     "n": 101,
+     "north": false
+    },
+    {
+     "district": "Dhahrat Laban",
+     "median": 4087,
+     "n": 87,
+     "north": false
+    },
+    {
+     "district": "Al Nahdah",
+     "median": 4398,
+     "n": 72,
+     "north": false
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4594,
+     "n": 84,
+     "north": false
+    },
+    {
+     "district": "Qurtubah",
+     "median": 4742,
+     "n": 88,
+     "north": false
+    },
+    {
+     "district": "Al Sahafa",
+     "median": 5521,
+     "n": 81,
+     "north": true
+    },
+    {
+     "district": "Al Olaya",
+     "median": 5872,
+     "n": 74,
+     "north": false
+    },
+    {
+     "district": "Al Yasmin",
+     "median": 5899,
+     "n": 71,
+     "north": true
+    },
+    {
+     "district": "Al Nakheel",
+     "median": 5945,
+     "n": 86,
+     "north": true
+    },
+    {
+     "district": "Al Narjis",
+     "median": 6099,
+     "n": 88,
+     "north": true
+    },
+    {
+     "district": "Al Malqa",
+     "median": 6522,
+     "n": 73,
+     "north": true
+    },
+    {
+     "district": "Al Aqiq",
+     "median": 6564,
+     "n": 72,
+     "north": true
+    },
+    {
+     "district": "Hittin",
+     "median": 6823,
+     "n": 92,
+     "north": true
+    }
+   ],
+   "Tabuk": [
+    {
+     "district": "Al Faisaliyah",
+     "median": 2283,
+     "n": 53
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 2342,
+     "n": 56
+    },
+    {
+     "district": "Al Muruj",
+     "median": 2583,
+     "n": 72
+    }
+   ]
+  },
+  "Apartment": {
+   "Abha": [
+    {
+     "district": "Al Wardatain",
+     "median": 2797,
+     "n": 30
+    },
+    {
+     "district": "Al Mahalah",
+     "median": 2809,
+     "n": 22
+    },
+    {
+     "district": "Al Mansak",
+     "median": 3319,
+     "n": 27
+    }
+   ],
+   "Buraidah": [
+    {
+     "district": "Al Iskan",
+     "median": 2201,
+     "n": 25
+    },
+    {
+     "district": "Al Safra",
+     "median": 2383,
+     "n": 24
+    },
+    {
+     "district": "Al Rayyan",
+     "median": 2403,
+     "n": 35
+    }
+   ],
+   "Dammam": [
+    {
+     "district": "Al Shulah",
+     "median": 3016,
+     "n": 24
+    },
+    {
+     "district": "Al Muntazah",
+     "median": 3022,
+     "n": 28
+    },
+    {
+     "district": "Al Mazruiyah",
+     "median": 3064,
+     "n": 31
+    },
+    {
+     "district": "Al Nur",
+     "median": 3266,
+     "n": 32
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 3596,
+     "n": 21
+    },
+    {
+     "district": "Al Shati",
+     "median": 4131,
+     "n": 26
+    }
+   ],
+   "Jeddah": [
+    {
+     "district": "Al Hamdaniyah",
+     "median": 3250,
+     "n": 32
+    },
+    {
+     "district": "Al Samer",
+     "median": 3730,
+     "n": 28
+    },
+    {
+     "district": "Al Safa",
+     "median": 4131,
+     "n": 36
+    },
+    {
+     "district": "Al Naeem",
+     "median": 4160,
+     "n": 34
+    },
+    {
+     "district": "Al Rehab",
+     "median": 4162,
+     "n": 34
+    },
+    {
+     "district": "Al Marwah",
+     "median": 4264,
+     "n": 31
+    },
+    {
+     "district": "Al Salamah",
+     "median": 4795,
+     "n": 39
+    },
+    {
+     "district": "Al Zahra",
+     "median": 5000,
+     "n": 29
+    },
+    {
+     "district": "Obhur Al Shamaliyah",
+     "median": 5303,
+     "n": 43
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 5314,
+     "n": 22
+    },
+    {
+     "district": "Al Shati",
+     "median": 6232,
+     "n": 44
+    }
+   ],
+   "Khobar": [
+    {
+     "district": "Al Aqrabiyah",
+     "median": 3816,
+     "n": 23
+    },
+    {
+     "district": "Al Rakah",
+     "median": 3957,
+     "n": 25
+    },
+    {
+     "district": "Al Hizam Al Akhdar",
+     "median": 4340,
+     "n": 24
+    },
+    {
+     "district": "Al Ulaya",
+     "median": 4803,
+     "n": 14
+    },
+    {
+     "district": "Al Khuzama",
+     "median": 4949,
+     "n": 26
+    }
+   ],
+   "Madinah": [
+    {
+     "district": "Shuran",
+     "median": 3392,
+     "n": 38
+    },
+    {
+     "district": "Al Khalidiyah",
+     "median": 3900,
+     "n": 22
+    },
+    {
+     "district": "Al Rabwah",
+     "median": 3986,
+     "n": 21
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 4057,
+     "n": 21
+    },
+    {
+     "district": "Qurban",
+     "median": 4330,
+     "n": 35
+    }
+   ],
+   "Makkah": [
+    {
+     "district": "Batha Quraish",
+     "median": 3994,
+     "n": 28
+    },
+    {
+     "district": "Al Naseem",
+     "median": 4550,
+     "n": 26
+    },
+    {
+     "district": "Al Shawqiyah",
+     "median": 4911,
+     "n": 34
+    },
+    {
+     "district": "Al Awali",
+     "median": 5556,
+     "n": 39
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 6212,
+     "n": 30
+    }
+   ],
+   "Riyadh": [
+    {
+     "district": "Badr",
+     "median": 3375,
+     "n": 27,
+     "north": false
+    },
+    {
+     "district": "Al Shifa",
+     "median": 3389,
+     "n": 36,
+     "north": false
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3613,
+     "n": 32,
+     "north": false
+    },
+    {
+     "district": "Al Suwaidi",
+     "median": 3949,
+     "n": 33,
+     "north": false
+    },
+    {
+     "district": "Dhahrat Laban",
+     "median": 4312,
+     "n": 30,
+     "north": false
+    },
+    {
+     "district": "Al Rimal",
+     "median": 4363,
+     "n": 35,
+     "north": false
+    },
+    {
+     "district": "Al Nahdah",
+     "median": 4755,
+     "n": 28,
+     "north": false
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4870,
+     "n": 35,
+     "north": false
+    },
+    {
+     "district": "Qurtubah",
+     "median": 5165,
+     "n": 36,
+     "north": false
+    },
+    {
+     "district": "Al Sahafa",
+     "median": 5706,
+     "n": 36,
+     "north": true
+    },
+    {
+     "district": "Al Narjis",
+     "median": 5921,
+     "n": 40,
+     "north": true
+    },
+    {
+     "district": "Al Olaya",
+     "median": 6194,
+     "n": 32,
+     "north": false
+    },
+    {
+     "district": "Al Yasmin",
+     "median": 6427,
+     "n": 32,
+     "north": true
+    },
+    {
+     "district": "Al Nakheel",
+     "median": 6541,
+     "n": 39,
+     "north": true
+    },
+    {
+     "district": "Al Malqa",
+     "median": 7005,
+     "n": 22,
+     "north": true
+    },
+    {
+     "district": "Al Aqiq",
+     "median": 7011,
+     "n": 29,
+     "north": true
+    },
+    {
+     "district": "Hittin",
+     "median": 7263,
+     "n": 35,
+     "north": true
+    }
+   ],
+   "Tabuk": [
+    {
+     "district": "Al Faisaliyah",
+     "median": 2482,
+     "n": 23
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 2597,
+     "n": 22
+    },
+    {
+     "district": "Al Muruj",
+     "median": 2602,
+     "n": 31
+    }
+   ]
+  },
+  "Floor": {
+   "Abha": [
+    {
+     "district": "Al Mahalah",
+     "median": 2311,
+     "n": 7
+    },
+    {
+     "district": "Al Mansak",
+     "median": 2338,
+     "n": 9
+    },
+    {
+     "district": "Al Wardatain",
+     "median": 2519,
+     "n": 12
+    }
+   ],
+   "Buraidah": [
+    {
+     "district": "Al Iskan",
+     "median": 2075,
+     "n": 13
+    },
+    {
+     "district": "Al Rayyan",
+     "median": 2197,
+     "n": 10
+    },
+    {
+     "district": "Al Safra",
+     "median": 2319,
+     "n": 10
+    }
+   ],
+   "Dammam": [
+    {
+     "district": "Al Shulah",
+     "median": 2696,
+     "n": 7
+    },
+    {
+     "district": "Al Muntazah",
+     "median": 2734,
+     "n": 15
+    },
+    {
+     "district": "Al Mazruiyah",
+     "median": 2841,
+     "n": 9
+    },
+    {
+     "district": "Al Nur",
+     "median": 2886,
+     "n": 10
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 3071,
+     "n": 5
+    },
+    {
+     "district": "Al Shati",
+     "median": 3807,
+     "n": 10
+    }
+   ],
+   "Jeddah": [
+    {
+     "district": "Al Hamdaniyah",
+     "median": 2792,
+     "n": 11
+    },
+    {
+     "district": "Al Safa",
+     "median": 3191,
+     "n": 10
+    },
+    {
+     "district": "Al Samer",
+     "median": 3334,
+     "n": 18
+    },
+    {
+     "district": "Al Rehab",
+     "median": 3508,
+     "n": 16
+    },
+    {
+     "district": "Al Marwah",
+     "median": 3738,
+     "n": 14
+    },
+    {
+     "district": "Al Naeem",
+     "median": 4224,
+     "n": 10
+    },
+    {
+     "district": "Al Salamah",
+     "median": 4277,
+     "n": 19
+    },
+    {
+     "district": "Al Zahra",
+     "median": 4396,
+     "n": 19
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4468,
+     "n": 17
+    },
+    {
+     "district": "Obhur Al Shamaliyah",
+     "median": 4874,
+     "n": 13
+    },
+    {
+     "district": "Al Shati",
+     "median": 5450,
+     "n": 16
+    }
+   ],
+   "Khobar": [
+    {
+     "district": "Al Aqrabiyah",
+     "median": 3104,
+     "n": 14
+    },
+    {
+     "district": "Al Rakah",
+     "median": 3251,
+     "n": 13
+    },
+    {
+     "district": "Al Hizam Al Akhdar",
+     "median": 3571,
+     "n": 11
+    },
+    {
+     "district": "Al Ulaya",
+     "median": 3916,
+     "n": 12
+    },
+    {
+     "district": "Al Khuzama",
+     "median": 4276,
+     "n": 8
+    }
+   ],
+   "Madinah": [
+    {
+     "district": "Shuran",
+     "median": 3020,
+     "n": 10
+    },
+    {
+     "district": "Al Khalidiyah",
+     "median": 3410,
+     "n": 16
+    },
+    {
+     "district": "Al Rabwah",
+     "median": 3580,
+     "n": 11
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3899,
+     "n": 6
+    },
+    {
+     "district": "Qurban",
+     "median": 4275,
+     "n": 10
+    }
+   ],
+   "Makkah": [
+    {
+     "district": "Batha Quraish",
+     "median": 3707,
+     "n": 10
+    },
+    {
+     "district": "Al Naseem",
+     "median": 3807,
+     "n": 12
+    },
+    {
+     "district": "Al Shawqiyah",
+     "median": 4489,
+     "n": 21
+    },
+    {
+     "district": "Al Awali",
+     "median": 4977,
+     "n": 7
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 5693,
+     "n": 8
+    }
+   ],
+   "Riyadh": [
+    {
+     "district": "Al Aziziyah",
+     "median": 3077,
+     "n": 11,
+     "north": false
+    },
+    {
+     "district": "Badr",
+     "median": 3095,
+     "n": 10,
+     "north": false
+    },
+    {
+     "district": "Al Suwaidi",
+     "median": 3109,
+     "n": 10,
+     "north": false
+    },
+    {
+     "district": "Al Shifa",
+     "median": 3188,
+     "n": 14,
+     "north": false
+    },
+    {
+     "district": "Al Rimal",
+     "median": 3402,
+     "n": 23,
+     "north": false
+    },
+    {
+     "district": "Dhahrat Laban",
+     "median": 3589,
+     "n": 17,
+     "north": false
+    },
+    {
+     "district": "Al Nahdah",
+     "median": 4111,
+     "n": 19,
+     "north": false
+    },
+    {
+     "district": "Qurtubah",
+     "median": 4306,
+     "n": 15,
+     "north": false
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4554,
+     "n": 18,
+     "north": false
+    },
+    {
+     "district": "Al Yasmin",
+     "median": 4956,
+     "n": 16,
+     "north": true
+    },
+    {
+     "district": "Al Sahafa",
+     "median": 5038,
+     "n": 15,
+     "north": true
+    },
+    {
+     "district": "Al Olaya",
+     "median": 5222,
+     "n": 12,
+     "north": false
+    },
+    {
+     "district": "Al Nakheel",
+     "median": 5709,
+     "n": 11,
+     "north": true
+    },
+    {
+     "district": "Al Aqiq",
+     "median": 5740,
+     "n": 11,
+     "north": true
+    },
+    {
+     "district": "Al Narjis",
+     "median": 5862,
+     "n": 9,
+     "north": true
+    },
+    {
+     "district": "Al Malqa",
+     "median": 6243,
+     "n": 12,
+     "north": true
+    },
+    {
+     "district": "Hittin",
+     "median": 6272,
+     "n": 18,
+     "north": true
+    }
+   ],
+   "Tabuk": [
+    {
+     "district": "Al Rawdah",
+     "median": 1835,
+     "n": 6
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 2098,
+     "n": 12
+    },
+    {
+     "district": "Al Muruj",
+     "median": 2399,
+     "n": 19
+    }
+   ]
+  },
+  "Townhouse": {
+   "Abha": [
+    {
+     "district": "Al Mansak",
+     "median": 2562,
+     "n": 6
+    },
+    {
+     "district": "Al Mahalah",
+     "median": 2649,
+     "n": 6
+    },
+    {
+     "district": "Al Wardatain",
+     "median": 2857,
+     "n": 9
+    }
+   ],
+   "Buraidah": [
+    {
+     "district": "Al Iskan",
+     "median": 2276,
+     "n": 7
+    },
+    {
+     "district": "Al Rayyan",
+     "median": 2287,
+     "n": 18
+    },
+    {
+     "district": "Al Safra",
+     "median": 2418,
+     "n": 9
+    }
+   ],
+   "Dammam": [
+    {
+     "district": "Al Shulah",
+     "median": 2520,
+     "n": 5
+    },
+    {
+     "district": "Al Mazruiyah",
+     "median": 2745,
+     "n": 8
+    },
+    {
+     "district": "Al Muntazah",
+     "median": 2841,
+     "n": 7
+    },
+    {
+     "district": "Al Nur",
+     "median": 3073,
+     "n": 12
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 3684,
+     "n": 9
+    },
+    {
+     "district": "Al Shati",
+     "median": 3759,
+     "n": 5
+    }
+   ],
+   "Jeddah": [
+    {
+     "district": "Al Hamdaniyah",
+     "median": 2731,
+     "n": 10
+    },
+    {
+     "district": "Al Samer",
+     "median": 3646,
+     "n": 10
+    },
+    {
+     "district": "Al Safa",
+     "median": 3782,
+     "n": 6
+    },
+    {
+     "district": "Al Rehab",
+     "median": 3836,
+     "n": 8
+    },
+    {
+     "district": "Al Marwah",
+     "median": 3884,
+     "n": 6
+    },
+    {
+     "district": "Al Naeem",
+     "median": 4171,
+     "n": 14
+    },
+    {
+     "district": "Al Zahra",
+     "median": 4643,
+     "n": 12
+    },
+    {
+     "district": "Al Salamah",
+     "median": 4966,
+     "n": 5
+    },
+    {
+     "district": "Obhur Al Shamaliyah",
+     "median": 5207,
+     "n": 9
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 5320,
+     "n": 8
+    },
+    {
+     "district": "Al Shati",
+     "median": 5987,
+     "n": 10
+    }
+   ],
+   "Khobar": [
+    {
+     "district": "Al Aqrabiyah",
+     "median": 3373,
+     "n": 8
+    },
+    {
+     "district": "Al Rakah",
+     "median": 3439,
+     "n": 8
+    },
+    {
+     "district": "Al Ulaya",
+     "median": 3841,
+     "n": 3
+    },
+    {
+     "district": "Al Hizam Al Akhdar",
+     "median": 3892,
+     "n": 7
+    },
+    {
+     "district": "Al Khuzama",
+     "median": 4824,
+     "n": 6
+    }
+   ],
+   "Madinah": [
+    {
+     "district": "Shuran",
+     "median": 3107,
+     "n": 11
+    },
+    {
+     "district": "Al Khalidiyah",
+     "median": 3468,
+     "n": 6
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3768,
+     "n": 8
+    },
+    {
+     "district": "Al Rabwah",
+     "median": 3944,
+     "n": 9
+    },
+    {
+     "district": "Qurban",
+     "median": 4146,
+     "n": 12
+    }
+   ],
+   "Makkah": [
+    {
+     "district": "Batha Quraish",
+     "median": 3779,
+     "n": 16
+    },
+    {
+     "district": "Al Naseem",
+     "median": 4191,
+     "n": 9
+    },
+    {
+     "district": "Al Shawqiyah",
+     "median": 4829,
+     "n": 10
+    },
+    {
+     "district": "Al Awali",
+     "median": 5390,
+     "n": 13
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 5588,
+     "n": 10
+    }
+   ],
+   "Riyadh": [
+    {
+     "district": "Al Aziziyah",
+     "median": 2889,
+     "n": 8,
+     "north": false
+    },
+    {
+     "district": "Al Shifa",
+     "median": 3171,
+     "n": 8,
+     "north": false
+    },
+    {
+     "district": "Badr",
+     "median": 3524,
+     "n": 5,
+     "north": false
+    },
+    {
+     "district": "Al Rimal",
+     "median": 3615,
+     "n": 10,
+     "north": false
+    },
+    {
+     "district": "Al Suwaidi",
+     "median": 3657,
+     "n": 14,
+     "north": false
+    },
+    {
+     "district": "Al Nahdah",
+     "median": 4305,
+     "n": 4,
+     "north": false
+    },
+    {
+     "district": "Dhahrat Laban",
+     "median": 4586,
+     "n": 11,
+     "north": false
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4735,
+     "n": 4,
+     "north": false
+    },
+    {
+     "district": "Qurtubah",
+     "median": 4742,
+     "n": 15,
+     "north": false
+    },
+    {
+     "district": "Al Nakheel",
+     "median": 5254,
+     "n": 16,
+     "north": true
+    },
+    {
+     "district": "Al Sahafa",
+     "median": 5410,
+     "n": 13,
+     "north": true
+    },
+    {
+     "district": "Al Yasmin",
+     "median": 5530,
+     "n": 2,
+     "north": true
+    },
+    {
+     "district": "Al Olaya",
+     "median": 5708,
+     "n": 11,
+     "north": false
+    },
+    {
+     "district": "Al Narjis",
+     "median": 5711,
+     "n": 12,
+     "north": true
+    },
+    {
+     "district": "Al Aqiq",
+     "median": 5748,
+     "n": 5,
+     "north": true
+    },
+    {
+     "district": "Al Malqa",
+     "median": 6849,
+     "n": 8,
+     "north": true
+    },
+    {
+     "district": "Hittin",
+     "median": 7061,
+     "n": 17,
+     "north": true
+    }
+   ],
+   "Tabuk": [
+    {
+     "district": "Al Rawdah",
+     "median": 2205,
+     "n": 10
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 2343,
+     "n": 8
+    },
+    {
+     "district": "Al Muruj",
+     "median": 2367,
+     "n": 1
+    }
+   ]
+  },
+  "Villa": {
+   "Abha": [
+    {
+     "district": "Al Wardatain",
+     "median": 2418,
+     "n": 13
+    },
+    {
+     "district": "Al Mahalah",
+     "median": 2587,
+     "n": 14
+    },
+    {
+     "district": "Al Mansak",
+     "median": 2676,
+     "n": 17
+    }
+   ],
+   "Buraidah": [
+    {
+     "district": "Al Iskan",
+     "median": 1973,
+     "n": 22
+    },
+    {
+     "district": "Al Safra",
+     "median": 2188,
+     "n": 12
+    },
+    {
+     "district": "Al Rayyan",
+     "median": 2235,
+     "n": 17
+    }
+   ],
+   "Dammam": [
+    {
+     "district": "Al Shulah",
+     "median": 2642,
+     "n": 19
+    },
+    {
+     "district": "Al Muntazah",
+     "median": 2780,
+     "n": 24
+    },
+    {
+     "district": "Al Mazruiyah",
+     "median": 2917,
+     "n": 19
+    },
+    {
+     "district": "Al Nur",
+     "median": 3024,
+     "n": 18
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 3390,
+     "n": 23
+    },
+    {
+     "district": "Al Shati",
+     "median": 3940,
+     "n": 18
+    }
+   ],
+   "Jeddah": [
+    {
+     "district": "Al Hamdaniyah",
+     "median": 2920,
+     "n": 30
+    },
+    {
+     "district": "Al Safa",
+     "median": 3379,
+     "n": 17
+    },
+    {
+     "district": "Al Samer",
+     "median": 3582,
+     "n": 22
+    },
+    {
+     "district": "Al Rehab",
+     "median": 3767,
+     "n": 21
+    },
+    {
+     "district": "Al Marwah",
+     "median": 3976,
+     "n": 14
+    },
+    {
+     "district": "Al Naeem",
+     "median": 4099,
+     "n": 22
+    },
+    {
+     "district": "Al Salamah",
+     "median": 4288,
+     "n": 18
+    },
+    {
+     "district": "Al Zahra",
+     "median": 4334,
+     "n": 16
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4602,
+     "n": 18
+    },
+    {
+     "district": "Obhur Al Shamaliyah",
+     "median": 5307,
+     "n": 27
+    },
+    {
+     "district": "Al Shati",
+     "median": 5664,
+     "n": 16
+    }
+   ],
+   "Khobar": [
+    {
+     "district": "Al Aqrabiyah",
+     "median": 3410,
+     "n": 12
+    },
+    {
+     "district": "Al Rakah",
+     "median": 3515,
+     "n": 24
+    },
+    {
+     "district": "Al Hizam Al Akhdar",
+     "median": 3908,
+     "n": 22
+    },
+    {
+     "district": "Al Ulaya",
+     "median": 4015,
+     "n": 12
+    },
+    {
+     "district": "Al Khuzama",
+     "median": 4464,
+     "n": 16
+    }
+   ],
+   "Madinah": [
+    {
+     "district": "Shuran",
+     "median": 3331,
+     "n": 16
+    },
+    {
+     "district": "Al Khalidiyah",
+     "median": 3474,
+     "n": 24
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3792,
+     "n": 22
+    },
+    {
+     "district": "Qurban",
+     "median": 3938,
+     "n": 15
+    },
+    {
+     "district": "Al Rabwah",
+     "median": 4034,
+     "n": 12
+    }
+   ],
+   "Makkah": [
+    {
+     "district": "Batha Quraish",
+     "median": 3725,
+     "n": 24
+    },
+    {
+     "district": "Al Naseem",
+     "median": 3885,
+     "n": 24
+    },
+    {
+     "district": "Al Shawqiyah",
+     "median": 4874,
+     "n": 21
+    },
+    {
+     "district": "Al Awali",
+     "median": 4939,
+     "n": 21
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 5734,
+     "n": 17
+    }
+   ],
+   "Riyadh": [
+    {
+     "district": "Al Shifa",
+     "median": 2716,
+     "n": 25,
+     "north": false
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3152,
+     "n": 27,
+     "north": false
+    },
+    {
+     "district": "Badr",
+     "median": 3321,
+     "n": 20,
+     "north": false
+    },
+    {
+     "district": "Al Suwaidi",
+     "median": 3392,
+     "n": 28,
+     "north": false
+    },
+    {
+     "district": "Dhahrat Laban",
+     "median": 3967,
+     "n": 29,
+     "north": false
+    },
+    {
+     "district": "Al Rimal",
+     "median": 3990,
+     "n": 33,
+     "north": false
+    },
+    {
+     "district": "Al Nahdah",
+     "median": 4162,
+     "n": 21,
+     "north": false
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 4396,
+     "n": 27,
+     "north": false
+    },
+    {
+     "district": "Qurtubah",
+     "median": 4535,
+     "n": 22,
+     "north": false
+    },
+    {
+     "district": "Al Sahafa",
+     "median": 5644,
+     "n": 17,
+     "north": true
+    },
+    {
+     "district": "Al Yasmin",
+     "median": 5695,
+     "n": 21,
+     "north": true
+    },
+    {
+     "district": "Al Nakheel",
+     "median": 5695,
+     "n": 20,
+     "north": true
+    },
+    {
+     "district": "Al Olaya",
+     "median": 6045,
+     "n": 19,
+     "north": false
+    },
+    {
+     "district": "Al Narjis",
+     "median": 6151,
+     "n": 27,
+     "north": true
+    },
+    {
+     "district": "Hittin",
+     "median": 6180,
+     "n": 22,
+     "north": true
+    },
+    {
+     "district": "Al Malqa",
+     "median": 6522,
+     "n": 31,
+     "north": true
+    },
+    {
+     "district": "Al Aqiq",
+     "median": 6711,
+     "n": 27,
+     "north": true
+    }
+   ],
+   "Tabuk": [
+    {
+     "district": "Al Faisaliyah",
+     "median": 2151,
+     "n": 10
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 2309,
+     "n": 18
+    },
+    {
+     "district": "Al Muruj",
+     "median": 2602,
+     "n": 21
+    }
+   ]
+  },
+  "Land": {
+   "Abha": [
+    {
+     "district": "Al Wardatain",
+     "median": 1328,
+     "n": 9
+    },
+    {
+     "district": "Al Mahalah",
+     "median": 1364,
+     "n": 13
+    },
+    {
+     "district": "Al Mansak",
+     "median": 1514,
+     "n": 7
+    }
+   ],
+   "Buraidah": [
+    {
+     "district": "Al Iskan",
+     "median": 1006,
+     "n": 7
+    },
+    {
+     "district": "Al Rayyan",
+     "median": 1174,
+     "n": 9
+    },
+    {
+     "district": "Al Safra",
+     "median": 1185,
+     "n": 11
+    }
+   ],
+   "Dammam": [
+    {
+     "district": "Al Shulah",
+     "median": 1541,
+     "n": 13
+    },
+    {
+     "district": "Al Muntazah",
+     "median": 1587,
+     "n": 10
+    },
+    {
+     "district": "Al Mazruiyah",
+     "median": 1633,
+     "n": 10
+    },
+    {
+     "district": "Al Nur",
+     "median": 1758,
+     "n": 5
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 1893,
+     "n": 18
+    },
+    {
+     "district": "Al Shati",
+     "median": 2277,
+     "n": 4
+    }
+   ],
+   "Jeddah": [
+    {
+     "district": "Al Hamdaniyah",
+     "median": 1849,
+     "n": 16
+    },
+    {
+     "district": "Al Samer",
+     "median": 2208,
+     "n": 16
+    },
+    {
+     "district": "Al Safa",
+     "median": 2296,
+     "n": 19
+    },
+    {
+     "district": "Al Rehab",
+     "median": 2481,
+     "n": 13
+    },
+    {
+     "district": "Al Marwah",
+     "median": 2487,
+     "n": 16
+    },
+    {
+     "district": "Al Naeem",
+     "median": 2779,
+     "n": 9
+    },
+    {
+     "district": "Al Salamah",
+     "median": 2796,
+     "n": 14
+    },
+    {
+     "district": "Al Zahra",
+     "median": 2847,
+     "n": 17
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 3235,
+     "n": 18
+    },
+    {
+     "district": "Obhur Al Shamaliyah",
+     "median": 3423,
+     "n": 17
+    },
+    {
+     "district": "Al Shati",
+     "median": 3757,
+     "n": 19
+    }
+   ],
+   "Khobar": [
+    {
+     "district": "Al Aqrabiyah",
+     "median": 2129,
+     "n": 12
+    },
+    {
+     "district": "Al Rakah",
+     "median": 2209,
+     "n": 9
+    },
+    {
+     "district": "Al Hizam Al Akhdar",
+     "median": 2278,
+     "n": 14
+    },
+    {
+     "district": "Al Khuzama",
+     "median": 2654,
+     "n": 11
+    },
+    {
+     "district": "Al Ulaya",
+     "median": 2666,
+     "n": 10
+    }
+   ],
+   "Madinah": [
+    {
+     "district": "Shuran",
+     "median": 1964,
+     "n": 9
+    },
+    {
+     "district": "Al Khalidiyah",
+     "median": 2157,
+     "n": 14
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 2234,
+     "n": 11
+    },
+    {
+     "district": "Qurban",
+     "median": 2487,
+     "n": 13
+    },
+    {
+     "district": "Al Rabwah",
+     "median": 2503,
+     "n": 13
+    }
+   ],
+   "Makkah": [
+    {
+     "district": "Al Naseem",
+     "median": 2646,
+     "n": 15
+    },
+    {
+     "district": "Batha Quraish",
+     "median": 2804,
+     "n": 10
+    },
+    {
+     "district": "Al Shawqiyah",
+     "median": 2808,
+     "n": 15
+    },
+    {
+     "district": "Al Awali",
+     "median": 3293,
+     "n": 10
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 3841,
+     "n": 9
+    }
+   ],
+   "Riyadh": [
+    {
+     "district": "Al Shifa",
+     "median": 2311,
+     "n": 18,
+     "north": false
+    },
+    {
+     "district": "Badr",
+     "median": 2397,
+     "n": 13,
+     "north": false
+    },
+    {
+     "district": "Al Aziziyah",
+     "median": 2551,
+     "n": 16,
+     "north": false
+    },
+    {
+     "district": "Al Suwaidi",
+     "median": 2854,
+     "n": 12,
+     "north": false
+    },
+    {
+     "district": "Al Rimal",
+     "median": 2967,
+     "n": 15,
+     "north": false
+    },
+    {
+     "district": "Dhahrat Laban",
+     "median": 3180,
+     "n": 19,
+     "north": false
+    },
+    {
+     "district": "Al Nahdah",
+     "median": 3305,
+     "n": 9,
+     "north": false
+    },
+    {
+     "district": "Al Rawdah",
+     "median": 3571,
+     "n": 17,
+     "north": false
+    },
+    {
+     "district": "Qurtubah",
+     "median": 3654,
+     "n": 18,
+     "north": false
+    },
+    {
+     "district": "Al Olaya",
+     "median": 4201,
+     "n": 22,
+     "north": false
+    },
+    {
+     "district": "Al Yasmin",
+     "median": 4355,
+     "n": 11,
+     "north": true
+    },
+    {
+     "district": "Al Sahafa",
+     "median": 4357,
+     "n": 20,
+     "north": true
+    },
+    {
+     "district": "Al Nakheel",
+     "median": 4645,
+     "n": 21,
+     "north": true
+    },
+    {
+     "district": "Al Narjis",
+     "median": 4790,
+     "n": 16,
+     "north": true
+    },
+    {
+     "district": "Hittin",
+     "median": 4806,
+     "n": 14,
+     "north": true
+    },
+    {
+     "district": "Al Aqiq",
+     "median": 4970,
+     "n": 15,
+     "north": true
+    },
+    {
+     "district": "Al Malqa",
+     "median": 5301,
+     "n": 14,
+     "north": true
+    }
+   ],
+   "Tabuk": [
+    {
+     "district": "Al Rawdah",
+     "median": 1125,
+     "n": 10
+    },
+    {
+     "district": "Al Faisaliyah",
+     "median": 1238,
+     "n": 11
+    },
+    {
+     "district": "Al Muruj",
+     "median": 1412,
+     "n": 11
+    }
+   ]
+  }
+ },
+ "matrix": {
+  "cities": [
+   "Riyadh",
+   "Makkah",
+   "Jeddah",
+   "Khobar",
+   "Madinah",
+   "Dammam",
+   "Abha",
+   "Tabuk",
+   "Buraidah"
+  ],
+  "types": [
+   "Apartment",
+   "Floor",
+   "Townhouse",
+   "Villa",
+   "Land"
+  ],
+  "median": [
+   [
+    5245,
+    4435,
+    4984,
+    4517,
+    3700
+   ],
+   [
+    5099,
+    4378,
+    4538,
+    4582,
+    2919
+   ],
+   [
+    4593,
+    4076,
+    4268,
+    4044,
+    2744
+   ],
+   [
+    4457,
+    3512,
+    3754,
+    3802,
+    2383
+   ],
+   [
+    3881,
+    3531,
+    3755,
+    3703,
+    2246
+   ],
+   [
+    3252,
+    2922,
+    3040,
+    3007,
+    1730
+   ],
+   [
+    2874,
+    2377,
+    2649,
+    2591,
+    1390
+   ],
+   [
+    2576,
+    2185,
+    2327,
+    2329,
+    1237
+   ],
+   [
+    2320,
+    2165,
+    2281,
+    2124,
+    1151
+   ]
+  ],
+  "n": [
+   [
+    560,
+    245,
+    165,
+    423,
+    272
+   ],
+   [
+    157,
+    58,
+    58,
+    108,
+    60
+   ],
+   [
+    374,
+    163,
+    99,
+    222,
+    177
+   ],
+   [
+    113,
+    58,
+    33,
+    88,
+    56
+   ],
+   [
+    140,
+    53,
+    47,
+    90,
+    61
+   ],
+   [
+    164,
+    56,
+    47,
+    122,
+    60
+   ],
+   [
+    81,
+    28,
+    22,
+    44,
+    29
+   ],
+   [
+    77,
+    37,
+    19,
+    50,
+    32
+   ],
+   [
+    85,
+    34,
+    35,
+    52,
+    27
+   ]
+  ]
+ },
+ "trend": {
+  "quarters": [
+   "2022 Q1",
+   "2022 Q2",
+   "2022 Q3",
+   "2022 Q4",
+   "2023 Q1",
+   "2023 Q2",
+   "2023 Q3",
+   "2023 Q4",
+   "2024 Q1",
+   "2024 Q2",
+   "2024 Q3",
+   "2024 Q4"
+  ],
+  "index": {
+   "Abha": [
+    100.0,
+    102.7,
+    106.3,
+    108.8,
+    103.3,
+    100.7,
+    105.2,
+    106.8,
+    108.2,
+    107.4,
+    106.0,
+    110.0
+   ],
+   "Buraidah": [
+    100.0,
+    98.8,
+    99.1,
+    97.9,
+    103.3,
+    106.8,
+    102.4,
+    107.6,
+    107.6,
+    105.0,
+    104.3,
+    102.6
+   ],
+   "Dammam": [
+    100.0,
+    102.5,
+    105.3,
+    107.1,
+    110.4,
+    107.1,
+    107.5,
+    109.3,
+    110.0,
+    111.8,
+    110.0,
+    116.8
+   ],
+   "Jeddah": [
+    100.0,
+    98.4,
+    102.4,
+    107.2,
+    106.0,
+    105.2,
+    107.5,
+    109.0,
+    105.7,
+    104.3,
+    106.4,
+    107.2
+   ],
+   "Khobar": [
+    100.0,
+    101.0,
+    103.6,
+    105.1,
+    105.9,
+    101.0,
+    97.7,
+    105.0,
+    109.1,
+    107.2,
+    108.1,
+    118.4
+   ],
+   "Madinah": [
+    100.0,
+    98.0,
+    95.3,
+    91.9,
+    93.7,
+    97.7,
+    96.8,
+    97.6,
+    100.7,
+    102.8,
+    102.3,
+    99.4
+   ],
+   "Makkah": [
+    100.0,
+    100.3,
+    105.8,
+    110.1,
+    105.9,
+    105.5,
+    109.9,
+    109.7,
+    106.5,
+    107.8,
+    113.3,
+    113.1
+   ],
+   "Riyadh": [
+    100.0,
+    102.8,
+    105.6,
+    107.2,
+    107.2,
+    106.3,
+    106.6,
+    109.2,
+    113.6,
+    115.3,
+    119.2,
+    128.6
+   ],
+   "Tabuk": [
+    100.0,
+    98.5,
+    94.5,
+    95.0,
+    99.1,
+    104.1,
+    109.3,
+    111.6,
+    110.0,
+    104.5,
+    100.8,
+    101.2
+   ]
+  },
+  "median": {
+   "Abha": [
+    2562,
+    2632,
+    2724,
+    2787,
+    2647,
+    2581,
+    2696,
+    2737,
+    2773,
+    2753,
+    2716,
+    2820
+   ],
+   "Buraidah": [
+    2211,
+    2185,
+    2190,
+    2164,
+    2284,
+    2360,
+    2265,
+    2378,
+    2378,
+    2321,
+    2305,
+    2268
+   ],
+   "Dammam": [
+    2839,
+    2910,
+    2989,
+    3041,
+    3134,
+    3040,
+    3052,
+    3103,
+    3122,
+    3174,
+    3122,
+    3316
+   ],
+   "Jeddah": [
+    4069,
+    4005,
+    4168,
+    4361,
+    4313,
+    4280,
+    4376,
+    4434,
+    4302,
+    4246,
+    4329,
+    4361
+   ],
+   "Khobar": [
+    3652,
+    3689,
+    3783,
+    3839,
+    3866,
+    3689,
+    3569,
+    3833,
+    3984,
+    3914,
+    3947,
+    4325
+   ],
+   "Madinah": [
+    3850,
+    3775,
+    3670,
+    3540,
+    3608,
+    3761,
+    3728,
+    3759,
+    3876,
+    3956,
+    3937,
+    3827
+   ],
+   "Makkah": [
+    4379,
+    4391,
+    4631,
+    4822,
+    4637,
+    4621,
+    4814,
+    4803,
+    4665,
+    4720,
+    4962,
+    4953
+   ],
+   "Riyadh": [
+    4379,
+    4502,
+    4624,
+    4692,
+    4693,
+    4656,
+    4668,
+    4783,
+    4972,
+    5050,
+    5218,
+    5631
+   ],
+   "Tabuk": [
+    2350,
+    2313,
+    2220,
+    2232,
+    2328,
+    2446,
+    2569,
+    2621,
+    2584,
+    2455,
+    2369,
+    2377
+   ]
+  }
+ },
+ "growth": [
+  {
+   "city": "Riyadh",
+   "start": 4590,
+   "end": 5331,
+   "change": 0.1614
+  },
+  {
+   "city": "Khobar",
+   "start": 3784,
+   "end": 4097,
+   "change": 0.0826
+  },
+  {
+   "city": "Dammam",
+   "start": 2989,
+   "end": 3214,
+   "change": 0.0755
+  },
+  {
+   "city": "Makkah",
+   "start": 4581,
+   "end": 4878,
+   "change": 0.0647
+  },
+  {
+   "city": "Madinah",
+   "start": 3687,
+   "end": 3908,
+   "change": 0.0601
+  },
+  {
+   "city": "Tabuk",
+   "start": 2292,
+   "end": 2386,
+   "change": 0.0411
+  },
+  {
+   "city": "Jeddah",
+   "start": 4167,
+   "end": 4328,
+   "change": 0.0388
+  },
+  {
+   "city": "Buraidah",
+   "start": 2171,
+   "end": 2244,
+   "change": 0.034
+  },
+  {
+   "city": "Abha",
+   "start": 2747,
+   "end": 2781,
+   "change": 0.0123
+  }
+ ],
+ "affordability": {
+  "year": 2024,
+  "median_ppsqm": {
+   "Apartment": {
+    "Abha": 2874.02,
+    "Buraidah": 2361.43,
+    "Dammam": 3343.95,
+    "Jeddah": 4619.05,
+    "Khobar": 4456.52,
+    "Madinah": 4170.98,
+    "Makkah": 5090.59,
+    "Riyadh": 5761.9,
+    "Tabuk": 2622.85
+   },
+   "Floor": {
+    "Abha": 2619.57,
+    "Buraidah": 2151.9,
+    "Dammam": 3022.25,
+    "Jeddah": 3908.05,
+    "Khobar": 3567.1,
+    "Madinah": 3730.36,
+    "Makkah": 4465.24,
+    "Riyadh": 4706.61,
+    "Tabuk": 2161.73
+   },
+   "Townhouse": {
+    "Abha": 2639.41,
+    "Buraidah": 2351.85,
+    "Dammam": 3087.77,
+    "Jeddah": 4551.53,
+    "Khobar": 4372.76,
+    "Madinah": 3790.01,
+    "Makkah": 4936.17,
+    "Riyadh": 5531.23,
+    "Tabuk": 2386.36
+   },
+   "Villa": {
+    "Abha": 2750.11,
+    "Buraidah": 2235.29,
+    "Dammam": 3273.81,
+    "Jeddah": 4094.71,
+    "Khobar": 3960.6,
+    "Madinah": 3750.0,
+    "Makkah": 4906.7,
+    "Riyadh": 5216.22,
+    "Tabuk": 2294.1
+   },
+   "Land": {
+    "Abha": 1518.52,
+    "Buraidah": 1150.65,
+    "Dammam": 2052.27,
+    "Jeddah": 2853.3,
+    "Khobar": 2635.16,
+    "Madinah": 2265.39,
+    "Makkah": 3061.67,
+    "Riyadh": 3959.44,
+    "Tabuk": 1258.42
+   }
+  }
+ },
+ "age_effect": [
+  {
+   "band": "0–1",
+   "relative": 1.113,
+   "n": 411
+  },
+  {
+   "band": "2–5",
+   "relative": 1.028,
+   "n": 1416
+  },
+  {
+   "band": "6–10",
+   "relative": 0.999,
+   "n": 1396
+  },
+  {
+   "band": "11–15",
+   "relative": 0.944,
+   "n": 609
+  },
+  {
+   "band": "16–20",
+   "relative": 0.91,
+   "n": 247
+  },
+  {
+   "band": "21+",
+   "relative": 0.839,
+   "n": 128
+  }
+ ],
+ "furnished_premium": 0.075801,
+ "elasticity": {
+  "Riyadh": 0.906,
+  "Jeddah": 0.946,
+  "Dammam": 0.939
+ },
+ "model": {
+  "intercept": 9.101281020635522,
+  "coefs": {
+   "log_area": 0.8820355227235515,
+   "age_years": -0.011307037088823493,
+   "bedrooms": 0.005510213330723546,
+   "furnished": 0.06334779188053133,
+   "quarters_since_2022": 0.011622416563015985,
+   "city_Abha": -0.5609188253276738,
+   "city_Buraidah": -0.7542559391590514,
+   "city_Dammam": -0.4172238498024757,
+   "city_Jeddah": -0.0940747073598405,
+   "city_Khobar": -0.18454871876319398,
+   "city_Madinah": -0.23265558717551693,
+   "city_Makkah": -0.0075522554397624364,
+   "city_Tabuk": -0.6752921983296782,
+   "property_type_Floor": -0.08625823188138367,
+   "property_type_Townhouse": 0.0007176216756965548,
+   "property_type_Villa": 0.016509235346975536
+  },
+  "baseline_city": "Riyadh",
+  "baseline_type": "Apartment",
+  "r2": 0.8301,
+  "median_abs_error": 0.1507,
+  "n_train": 3365,
+  "n_test": 842,
+  "price_date": "2024-12-31",
+  "quarters_at_price_date": 11.9934282584885,
+  "effects": {
+   "area_elasticity": 0.882036,
+   "per_year_of_age": -0.011243,
+   "per_bedroom": 0.005525,
+   "furnished": 0.065397,
+   "per_year_market_trend": 0.047587
+  },
+  "city_effects": {
+   "Buraidah": -0.52964,
+   "Tabuk": -0.490992,
+   "Abha": -0.429316,
+   "Dammam": -0.341127,
+   "Madinah": -0.207574,
+   "Khobar": -0.168521,
+   "Jeddah": -0.089785,
+   "Makkah": -0.007524,
+   "Riyadh": 0.0
+  },
+  "type_effects": {
+   "Floor": -0.082643,
+   "Apartment": 0.0,
+   "Townhouse": 0.000718,
+   "Villa": 0.016646
+  },
+  "ranges": {
+   "Apartment": {
+    "area_min": 84,
+    "area_max": 229,
+    "area_typical": 140,
+    "bedrooms_min": 1,
+    "bedrooms_max": 5,
+    "bedrooms_typical": 3,
+    "age_max": 22
+   },
+   "Floor": {
+    "area_min": 144,
+    "area_max": 325,
+    "area_typical": 218,
+    "bedrooms_min": 2,
+    "bedrooms_max": 6,
+    "bedrooms_typical": 4,
+    "age_max": 24
+   },
+   "Townhouse": {
+    "area_min": 195,
+    "area_max": 370,
+    "area_typical": 269,
+    "bedrooms_min": 3,
+    "bedrooms_max": 6,
+    "bedrooms_typical": 4,
+    "age_max": 23
+   },
+   "Villa": {
+    "area_min": 243,
+    "area_max": 669,
+    "area_typical": 407,
+    "bedrooms_min": 3,
+    "bedrooms_max": 8,
+    "bedrooms_typical": 6,
+    "age_max": 22
+   }
+  }
+ }
+}

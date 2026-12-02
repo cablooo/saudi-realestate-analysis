@@ -1,11 +1,13 @@
-# Saudi residential property prices: an exploratory analysis
+# Murabba: Saudi residential property prices, 2022–2024
 
-An end-to-end data analysis in **Python and pandas** of about 5,000 residential property listings across nine Saudi cities (2022–2024). It covers data cleaning, exploratory analysis, trend indexing and a hedonic regression model, all in one reproducible Jupyter notebook.
+An end-to-end data analysis of about 5,000 residential property listings across nine Saudi cities, published as an **interactive report**. It covers cleaning a messy dataset, exploratory analysis, trend indexing and a hedonic price model. Everything is done in **Python (pandas, scikit-learn)**, tested with **pytest**, written up in a **Jupyter notebook** and presented in a **React** site with hand-built charts and an in-browser price estimator.
 
-**Read the rendered notebook:** https://cablooo.github.io/saudi-realestate-analysis/
-**Notebook source:** [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb)
+**Interactive report:** https://cablooo.github.io/saudi-realestate-analysis/
+**Rendered notebook:** https://cablooo.github.io/saudi-realestate-analysis/notebook.html · [source](notebooks/analysis.ipynb)
 
-> **About the data.** The dataset is **synthetic**, produced by [`src/generate_dataset.py`](src/generate_dataset.py) with a fixed seed. It is calibrated to the rough price levels and growth trends in public 2022–2024 market summaries (Riyadh leading, coastal and holy cities next, regional cities cheapest), but it is **not** real transaction data. The generator also injects the problems a scraped dataset has, so the cleaning steps are genuine work: duplicate listings, 20+ spellings of the nine city names, missing values and data-entry errors.
+> **About the data.** The dataset is **synthetic**. It is produced by [`src/generate_dataset.py`](src/generate_dataset.py) with a fixed seed, and a test checks that the committed CSV matches the generator. It is calibrated to the rough price levels and growth trends in public 2022–2024 market summaries (Riyadh leading, coastal and holy cities next, regional cities cheapest), but it is **not** real transaction data. The generator also builds in the problems of a scraped dataset (duplicate listings, 23 spellings of nine city names, missing values and data-entry errors), so the cleaning is genuine work.
+
+![Report overview](docs/screenshots/overview.png)
 
 ## Key insights
 
@@ -14,46 +16,69 @@ An end-to-end data analysis in **Python and pandas** of about 5,000 residential 
 | 1 | **Riyadh is the most expensive market**, at a median of **SAR 4,819/m²** for homes. That is **2.2×** the cheapest city, Buraidah. |
 | 2 | **Riyadh is pulling away.** Prices there rose **+16%** between 2022 and 2024, against a median of **+5%** for the other cities. |
 | 3 | **District matters as much as city.** Inside Riyadh, Hittin is **2.3×** pricier per m² than Al Shifa, and the northern districts lead. |
-| 4 | **SAR 1M buys 174 m²** of apartment in Riyadh but **423 m²** in Buraidah. |
-| 5 | **New builds list ~11% above** 6–10-year-old homes, and value fades about **1% per year** of age. Furnished apartments list **~8% higher** per m². |
-| 6 | **Buyers pay for floor area, not room count.** Once size is controlled for, an extra bedroom adds under 1%. A 10% larger flat costs only ~9% more. |
-| 7 | A simple **hedonic regression explains 83%** of the variation in log price on held-out data, with a median error of **15%**. |
+| 4 | **City moves price far more than property type.** Apartment prices vary 2.3× between cities, while within any one city the four home types differ by less than 30%. |
+| 5 | **SAR 1M buys 174 m²** of apartment in Riyadh but **423 m²** in Buraidah. |
+| 6 | **New builds list ~11% above** 6–10-year-old homes, and furnished apartments list **~8% higher** per m². |
+| 7 | **Buyers pay for floor area, not room count.** With size held constant, an extra bedroom adds under 1%, and 10% more area costs about 9% more. |
+| 8 | A simple **hedonic regression explains 83%** of the variation in log price on held-out data, with a median error of **15%**. |
 
-## Charts
+All insights except #4 are generated as text by `Findings.insights()` from the computed numbers, so they can't drift from the data. The notebook prints them and the report shows them.
 
-| | |
+## The interactive report
+
+| Explore by city and district | Estimate a price |
 | --- | --- |
-| ![Price per m² by city](charts/02_price_per_sqm_by_city.png) | ![Indexed price trend](charts/05_price_trend_indexed.png) |
-| ![City × type heatmap](charts/03_city_type_heatmap.png) | ![Riyadh districts](charts/04_riyadh_districts.png) |
-| ![What SAR 1M buys](charts/08_what_1m_buys.png) | ![Age effect](charts/07_age_effect.png) |
+| ![City and district charts](docs/screenshots/cities.png) | ![Price estimator](docs/screenshots/estimator.png) |
 
-## What the notebook covers
+- **Cities and districts.**
+  - A city × type heatmap.
+  - Median and interquartile range per city, and district rankings for any city.
+  - Filter by property type: all homes, apartment, floor, townhouse, villa or land.
+- **Trends.**
+  - Quarterly price index (2022 Q1 = 100) with a snapping crosshair; the tooltip lists every city.
+  - 2022 → 2024 change by city.
+- **Affordability.** A budget slider shows the floor area that budget buys in each city at 2024 prices, for any property type.
+- **Drivers.** Age premium and discount, furnishing, size elasticity and bedroom effect.
+- **Price estimator.**
+  - Pick a city, type, area, age, bedrooms and furnishing. The browser evaluates the regression using the exported coefficients, with the same formula as the Python model (a test checks they agree).
+  - It also prices the same home in every other city.
+- **Method.**
+  - The cleaning pipeline with counts at each step.
+  - The spellings folded into each city, and examples of removed outliers.
+  - The model card and caveats.
 
-1. **Load and inspect:** dtypes, missing-value profile, value counts that expose the messy city names.
-2. **Cleaning:**
-   - drop exact duplicates
-   - normalise city spellings with an alias map
-   - impute missing bathrooms and age only where meaningful (land has neither)
-   - flag outliers *within each property type* using a 3×IQR rule on log price per m², plus a hard rule for impossible areas. This catches price typos with an extra zero and areas typed into the wrong field.
-3. **Market overview:** listing volume and property-type mix per city.
-4. **Price per m²:** distributions by city (box plot) and a city × type heatmap.
-5. **Riyadh districts:** median price per m² for 17 districts, with sample sizes.
-6. **Trends:** quarterly medians indexed to 2022 Q1 = 100, plus a 2022 → 2024 change table.
-7. **Drivers:**
-   - size: log–log elasticity per city
-   - age and furnishing: prices normalised against each city × type median so the comparison is like for like
-8. **Hedonic model:** `LinearRegression` on log price with city and type dummies, log area, age, bedrooms, furnishing and a time trend. Coefficients are converted to percentage effects.
-9. **Insights and caveats:** computed directly from the analysis variables, so the text can't drift from the numbers.
+Charts follow a consistent house style:
+- **Colour.** A colour-blind-safe palette validated in both light and dark mode, with fixed colours per city.
+- **Marks.** Thin, with direct labels.
+- **Interaction.** Hover and keyboard tooltips, plus a **table view** on every chart, so no value is reachable only by hovering.
+- **Themes.** Light and dark mode.
+
+![Trends](docs/screenshots/trends.png)
+
+## How it fits together
+
+```
+data/saudi_property_listings.csv      ← src/generate_dataset.py (seeded, mess included)
+        │
+src/cleaning.py    clean_listings(): duplicates, city aliases, imputation, per-type outlier rule
+src/analysis.py    distributions, district tables, trend index, drivers, hedonic model, insights
+        │                         │
+notebooks/analysis.ipynb          src/export_site_data.py → site/src/data/report.json (aggregates + coefficients)
+  (narrative + matplotlib charts)          │
+        │                         site/ (React + TypeScript + Vite) → GitHub Pages
+src/render_notebook.py → site/public/notebook.html
+```
+
+The notebook and the site share the same tested functions, so their numbers always agree.
 
 ## Tech stack
 
-Python 3.11+ · pandas · NumPy · Matplotlib · scikit-learn · Jupyter / nbconvert
-
-Charts follow a consistent house style ([`src/plot_style.py`](src/plot_style.py)):
-- headline titles with an explanatory subtitle
-- a colour-blind-safe palette, with at most three highlighted series and the rest in grey
-- a single-hue sequential ramp for magnitudes
-- direct labels instead of legends wherever possible
+| Layer | Tools |
+| --- | --- |
+| Analysis | Python 3.11+, pandas, NumPy, scikit-learn, Matplotlib, Jupyter / nbconvert |
+| Tests | pytest (22 tests, warnings treated as errors) |
+| Report site | React 19, TypeScript, Vite, Tailwind CSS v4, hand-built SVG charts, lucide-react |
+| Deploy | gh-pages → GitHub Pages |
 
 ## Run it yourself
 
@@ -64,37 +89,54 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 
-python src/generate_dataset.py          # (re)creates data/saudi_property_listings.csv
-jupyter lab notebooks/analysis.ipynb    # or: jupyter nbconvert --execute --to notebook --inplace notebooks/analysis.ipynb
+pytest                                    # 22 tests
+python src/generate_dataset.py            # (re)creates the CSV (identical output, seeded)
+jupyter nbconvert --execute --to notebook --inplace notebooks/analysis.ipynb   # re-run the notebook (rewrites charts/)
+python src/export_site_data.py            # refresh the report's data file
+python src/render_notebook.py             # refresh the notebook page in the report
+
+cd site
+npm install
+npm run dev                               # http://localhost:5190
+npm run build                             # static build in site/dist
 ```
 
-Running the notebook rewrites the PNGs in `charts/`. To rebuild the HTML page:
+### Tests
 
-```bash
-jupyter nbconvert --to html --template lab notebooks/analysis.ipynb --output-dir docs --output index
-```
+| File | What it checks |
+| --- | --- |
+| `test_dataset.py` | The generator is deterministic, the committed CSV matches it, and the injected problems are present |
+| `test_cleaning.py` | City aliases; duplicates, imputation and the report counts; outliers are exactly the data-entry errors; the outlier rule works per property type; the input is not mutated |
+| `test_analysis.py` | Distributions ordered and consistent, index starts at 100, growth and districts, relative prices, monotonic age effect, budget arithmetic, model quality and effect signs, manual `predict` equals scikit-learn, insights built from the numbers |
+| `test_site_export.py` | Strict JSON (no NaN), structure, **the committed `report.json` is up to date**, and the browser's estimator formula matches the model |
 
 ## Project structure
 
 ```
 saudi-realestate-analysis/
 ├── data/saudi_property_listings.csv   # generated dataset (5,045 rows incl. injected duplicates)
-├── notebooks/analysis.ipynb           # the analysis, executed, with outputs
+├── src/
+│   ├── generate_dataset.py            # documented, seeded data generator
+│   ├── cleaning.py                    # cleaning pipeline + CleaningReport
+│   ├── analysis.py                    # analysis functions, HedonicModel, Findings
+│   ├── export_site_data.py            # JSON export for the report site
+│   ├── render_notebook.py             # notebook → HTML (with alt text) for the site
+│   └── plot_style.py                  # shared Matplotlib styling
+├── notebooks/analysis.ipynb           # the narrative analysis, executed
 ├── charts/                            # figures exported by the notebook
-├── docs/index.html                    # rendered notebook (GitHub Pages)
-└── src/
-    ├── generate_dataset.py            # documented, seeded data generator
-    └── plot_style.py                  # shared Matplotlib styling
+├── tests/                             # pytest suite
+├── site/                              # React report (deployed to GitHub Pages)
+└── docs/screenshots/                  # README images
 ```
 
 ## What I learned
 
-- **Clean inside groups, not globally.** A SAR 20,000/m² *land* listing and a SAR 20,000/m² *apartment* mean different things, so flagging outliers per property type on a log scale caught real typos without discarding expensive-but-genuine homes.
-- **Normalise before comparing.** Comparing raw age or furnishing effects mixes in city and type composition. Dividing by each city × type median first gave clean, like-for-like answers.
-- **Index time series to compare markets with different price levels.** Setting 2022 Q1 = 100 puts Riyadh and Buraidah on one axis and makes relative growth obvious.
-- **Logs make price models interpretable.** Regressing log price turns coefficients into percentage effects, and log area gives the price elasticity of size directly.
-- **Generate the narrative from the numbers.** The insights cell builds its sentences from the computed variables, so re-running the notebook on new data can't leave stale claims behind.
-- **Good charts state the takeaway.** Headline titles, direct labels and one highlight colour communicated more than legends and rainbow palettes.
+- **Notebooks are for the story; modules are for the logic.** The first version kept all the logic in notebook cells, where none of it could be tested. Moving cleaning and analysis into modules made 22 tests possible and let the notebook and the website share one source of truth.
+- **Test the claims, not just the code.** While building the report I computed the heatmap headline from the data instead of copying it from the notebook, and it showed the notebook's claim that "a Riyadh floor costs more per m² than a Jeddah apartment" was wrong (4,435 vs 4,593 SAR/m²). Generating text from numbers, and checking prose against data, catches that kind of error.
+- **Clean inside groups, not globally.** A SAR 5,000/m² apartment is normal; a SAR 5,000/m² land plot is a typo. Flagging outliers per property type on a log scale caught real errors without discarding expensive but genuine homes.
+- **Normalise before comparing.** Dividing by each city × type median gives like-for-like answers about age and furnishing. Indexing to 2022 Q1 = 100 puts markets with very different price levels on one axis.
+- **Logs make price models readable.** Regressing log price turns coefficients into percentage effects, and log area gives the price elasticity of size directly. A model is also easy to ship: an intercept and sixteen coefficients run in the browser.
+- **Make the deliverable checkable.** Every chart has a table view, the exported JSON is tested for freshness, and the browser formula is tested against scikit-learn's prediction, so the website can't silently disagree with the analysis.
 
 ## License
 

@@ -1,0 +1,11 @@
+[project]
+name = "saudi-realestate-analysis"
+version = "1.1.0"
+description = "Exploratory analysis of (synthetic) Saudi residential property prices, with an interactive report site"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error"]
