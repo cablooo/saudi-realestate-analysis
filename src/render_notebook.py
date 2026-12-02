@@ -30,6 +30,7 @@ BANNER = """
 def render(notebook=NOTEBOOK, out=OUT) -> str:
     nb = nbformat.read(notebook, as_version=4)
     html, _ = HTMLExporter(template_name="lab").from_notebook_node(nb, resources={"metadata": {"name": "Saudi property prices: analysis notebook"}})
+    html = html.replace("</head>", '<link rel="icon" type="image/svg+xml" href="./favicon.svg">\n</head>', 1)
     head, sep, rest = html.partition("<body")
     tag_end = rest.index(">") + 1
     html = head + sep + rest[:tag_end] + BANNER + rest[tag_end:]
